@@ -41,7 +41,7 @@ python -m pip install glob2
 
 Then, download the model weights from <a href="https://drive.google.com/drive/folders/1t3LMJIIrSnCGwOEf53Cyg0lkSXd3M4Hm?usp=drive_link" target="_blank">this link</a> and save it under `./checkpoints/`.
 
-## Use torch hub to predcit normal
+## Use torch hub to predict normal
 ```
 import torch
 import cv2
